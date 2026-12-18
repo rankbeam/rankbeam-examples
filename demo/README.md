@@ -83,8 +83,8 @@ is the `require`/`repositories` block:
   never inside any distributed package — so package dists stay clean by
   separation (guardrail #12).
 - **Compatible versions.** The packages support PHP 8.2+ and Laravel 11–13
-  (Pro adds Filament 4–5 for its dashboard); this demo pins Laravel 12 and
-  `nesbot/carbon 3.11.*` for a deterministic build.
+  (Pro adds Filament 4–5 for its dashboard); this demo requires Laravel 12 and
+  `nesbot/carbon ^3.15.2`.
 - **A future `composer create-project rankbeam/demo`** can be cut from this same
   directory now that the packages are public; the Docker path stays the
   zero-setup option in the meantime.
