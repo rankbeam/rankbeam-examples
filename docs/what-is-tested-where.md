@@ -66,6 +66,6 @@ proof is the safety net that runs on a cadence and before a release.
 - **Chromium** — pinned by the `@playwright/test` version in
   [`e2e/package.json`](../e2e/package.json) (`1.60.0`); CI runs
   `playwright install chromium` so the browser build matches the library.
-- **nesbot/carbon** `3.11.*` — pinned in every app's `composer.json`. (Carbon
-  `3.12.0` changed the `Carbon::plus()` signature and is incompatible with
-  Laravel `12.62`; an un-pinned `minimum-stability: dev` install pulls it.)
+- **Ubuntu 24.04** keeps Chromium installation compatible with Playwright 1.60.0.
+- **Carbon** must satisfy `^3.15.2`. The five app lockfiles select the tested
+  Laravel and Carbon versions together.
